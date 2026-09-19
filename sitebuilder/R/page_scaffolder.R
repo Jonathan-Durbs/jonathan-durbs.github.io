@@ -1,262 +1,107 @@
 #' Create Quarto Page
 #'
-#' @import shiny
-#' @import miniUI
+#' Interactive GUI gadget to scaffold a new Quarto post or page with YAML header.
+#' Targets the Quarto website root directory and creates a folder named directly after
+#' the slugified page title, including user-specified tags/categories in the YAML front matter.
+#'
+#' @param site_dir Path to the Quarto site root directory. Defaults to "~/website/jonathan-durbs.github.io".
 #' @export
-create_quarto_page <- function() {
-  
-  # Set the Quarto website root directory
-  site_root <- fs::path_expand(
-    "~/website/jonathan-durbs.github.io"
-  )
-  
-  if (!fs::dir_exists(site_root)) {
-    stop(
-      "The website directory does not exist: ",
-      site_root,
-      call. = FALSE
-    )
+create_quarto_page <- function(site_dir = "~/website/jonathan-durbs.github.io") {
+  # Resolve expanded site directory path; fallback to getwd() if target doesn't exist
+  expanded_site_dir <- path.expand(site_dir)
+  if (!dir.exists(expanded_site_dir)) {
+    expanded_site_dir <- getwd()
   }
   
-  # Set the working directory to the website root
-  setwd(site_root)
+  # Scan existing top-level directories inside the Quarto site root folder
+  existing_dirs <- list.dirs(expanded_site_dir, full.names = FALSE, recursive = FALSE)
   
-  # Use the website root directly as the page creation directory
-  pages_base <- site_root
+  # Filter out hidden folders, build outputs, and package system folders
+  ignored_dirs <- c("docs", "site_libs", "sitebuilder", "_site", "_freeze", ".git", ".quarto", ".Rproj.user")
+  valid_dirs <- setdiff(existing_dirs, ignored_dirs)
+  valid_dirs <- valid_dirs[!grep("^\\.", valid_dirs)]
   
-  # Find existing directories under the website root
-  existing_dir_paths <- fs::dir_ls(
-    pages_base,
-    recurse = TRUE,
-    type = "directory"
-  )
+  # Default section options
+  default_sections <- c("Posts" = "posts", "About" = "about", "Projects" = "projects", "Fun Stuff" = "fun_stuff")
   
-  # Exclude hidden directories such as .git and .quarto
-  existing_dir_paths <- existing_dir_paths[
-    !grepl(
-      paste0(
-        "(^|[/\\\\])\\.",
-        "|[/\\\\]\\.git([/\\\\]|$)"
-      ),
-      existing_dir_paths
-    )
-  ]
-  
-  # Display paths relative to the website root
-  existing_dir_labels <- if (length(existing_dir_paths) > 0) {
-    fs::path_rel(
-      existing_dir_paths,
-      start = site_root
-    )
-  } else {
-    character()
+  # Dynamically construct selection options for UI
+  dir_choices <- default_sections
+  for (d in valid_dirs) {
+    if (!d %in% dir_choices) {
+      formatted_label <- paste0(toupper(substr(d, 1, 1)), substring(d, 2))
+      dir_choices[formatted_label] <- d
+    }
   }
+  dir_choices["Custom / New Subfolder..."] <- "custom"
+  dir_choices <- dir_choices[!duplicated(dir_choices)]
   
-  existing_dirs <- c(
-    "(Root / Top-Level)" = "",
-    stats::setNames(
-      existing_dir_paths,
-      existing_dir_labels
-    )
-  )
-  
-  ui <- miniPage(
-    gadgetTitleBar("Create Quarto Page"),
-    
-    miniContentPanel(
-      selectInput(
-        "parent_dir",
-        "Parent Folder (Optional for Nesting)",
-        choices = existing_dirs
+  ui <- miniUI::miniPage(
+    miniUI::gadgetTitleBar("Create Quarto Page"),
+    miniUI::miniContentPanel(
+      shiny::textInput("title", "Page / Post Title:", placeholder = "e.g., My New Research Page"),
+      shiny::selectInput("section", "Target Folder / Section:", choices = dir_choices),
+      shiny::conditionalPanel(
+        condition = "input.section == 'custom'",
+        shiny::textInput("custom_section", "Custom Subfolder Path:", placeholder = "e.g., about/subfolder or research")
       ),
-      
-      textInput(
-        "title",
-        "Page Title",
-        placeholder = "e.g., Leaflet Mapping"
-      ),
-      
-      textInput(
-        "subtitle",
-        "Subtitle",
-        placeholder = "e.g., Spatial analysis in R"
-      ),
-      
-      textInput(
-        "slug",
-        "Custom Folder Slug (Optional)",
-        placeholder = "e.g., Test or maps/leaflet"
-      ),
-      
-      textInput(
-        "tags",
-        "Categories/Tags (Comma Separated)",
-        placeholder = "Maps, R, Spatial"
-      ),
-      
-      dateInput(
-        "date",
-        "Publication Date",
-        value = Sys.Date()
-      ),
-      
-      checkboxInput(
-        "draft",
-        "Mark as Draft",
-        value = FALSE
-      )
+      shiny::textInput("author", "Author:", value = "Jonathan"),
+      shiny::textInput("tags", "Tags / Categories (comma-separated):", placeholder = "e.g., R, Docker, Quarto, Web"),
+      shiny::checkboxInput("draft", "Mark as Draft?", value = FALSE)
     )
   )
   
   server <- function(input, output, session) {
-    
-    observeEvent(input$done, {
-      req(input$title)
+    shiny::observeEvent(input$done, {
+      shiny::req(input$title)
       
-      # Use the custom slug, or derive one from the page title
-      raw_slug <- if (nzchar(trimws(input$slug))) {
-        trimws(input$slug)
+      # Determine section directory
+      target_folder <- if (input$section == "custom") input$custom_section else input$section
+      shiny::req(target_folder)
+      
+      # Create clean folder slug purely from the title
+      slug <- tolower(gsub("[^a-zA-Z0-9]+", "-", input$title))
+      slug <- gsub("^-|-$", "", slug)
+      
+      full_dir_path <- file.path(expanded_site_dir, target_folder, slug)
+      
+      if (!dir.exists(full_dir_path)) {
+        dir.create(full_dir_path, recursive = TRUE, showWarnings = FALSE)
+      }
+      
+      file_path <- file.path(full_dir_path, "index.qmd")
+      
+      # Process tags into YAML list format
+      tags_str <- ""
+      if (nzchar(trimws(input$tags))) {
+        tag_list <- trimws(unlist(strsplit(input$tags, ",")))
+        tag_list <- tag_list[nzchar(tag_list)]
+        if (length(tag_list) > 0) {
+          formatted_tags <- paste0("  - \"", tag_list, "\"", collapse = "\n")
+          tags_str <- paste0("categories:\n", formatted_tags, "\n")
+        }
+      }
+      
+      # Generate YAML front matter
+      yaml_content <- sprintf(
+        "---\ntitle: \"%s\"\nauthor: \"%s\"\ndate: \"%s\"\n%sdraft: %s\n---\n\nWrite your content here...\n",
+        input$title, input$author, Sys.Date(), tags_str, tolower(as.character(input$draft))
+      )
+      
+      writeLines(yaml_content, file_path)
+      
+      if (rstudioapi::isAvailable()) {
+        rstudioapi::navigateToFile(file_path)
+        rstudioapi::showDialog("Success", paste("Created new page at:", file_path))
       } else {
-        trimws(input$title)
+        message("Created new page at: ", file_path)
       }
-      
-      # Convert spaces to hyphens while preserving nested paths
-      sanitized_slug <- tolower(
-        gsub(
-          "[^A-Za-z0-9/_-]",
-          "",
-          gsub("\\s+", "-", raw_slug)
-        )
-      )
-      
-      # Normalize slashes
-      sanitized_slug <- gsub(
-        "/+",
-        "/",
-        sanitized_slug
-      )
-      
-      sanitized_slug <- gsub(
-        "^/+|/+$",
-        "",
-        sanitized_slug
-      )
-      
-      if (!nzchar(sanitized_slug)) {
-        showNotification(
-          "Please provide a valid title or slug.",
-          type = "error"
-        )
-        return()
-      }
-      
-      # Create the page directly under the website root
-      #
-      # With slug "Test", this becomes:
-      # ~/website/jonathan-durbs.github.io/Test
-      target_dir <- if (nzchar(input$parent_dir)) {
-        fs::path(
-          input$parent_dir,
-          sanitized_slug
-        )
-      } else {
-        fs::path(
-          site_root,
-          sanitized_slug
-        )
-      }
-      
-      if (fs::dir_exists(target_dir)) {
-        showNotification(
-          "Target directory already exists!",
-          type = "error"
-        )
-        return()
-      }
-      
-      fs::dir_create(
-        target_dir,
-        recurse = TRUE
-      )
-      
-      # Format the YAML categories
-      category_formatted <- if (nzchar(trimws(input$tags))) {
-        parsed_tags <- trimws(
-          unlist(strsplit(input$tags, ","))
-        )
-        
-        paste0(
-          "\ncategories:\n",
-          paste0(
-            "  - ",
-            parsed_tags,
-            collapse = "\n"
-          )
-        )
-      } else {
-        ""
-      }
-      
-      author_name <- getOption(
-        "sitebuilder.author",
-        "Jonathan Durbin"
-      )
-      
-      # Calculate the relative CSS path from the new page directory
-      css_path <- fs::path_rel(
-        fs::path(site_root, "styles.css"),
-        start = target_dir
-      )
-      
-      qmd_content <- glue::glue(
-        '---
-title: "{input$title}"
-subtitle: "{input$subtitle}"
-author: "{author_name}"
-date: {format(input$date, "%Y-%m-%d")}
-draft: {tolower(as.character(input$draft))}{category_formatted}
-format:
-  html:
-    css: "{css_path}"
----
-
-## Introduction
-
-Write post content here...
-'
-      )
-      
-      target_file <- fs::path(
-        target_dir,
-        "index.qmd"
-      )
-      
-      readr::write_file(
-        qmd_content,
-        target_file
-      )
-      
-      stopApp()
-      
-      rstudioapi::documentOpen(
-        target_file
-      )
+      shiny::stopApp()
     })
     
-    observeEvent(input$cancel, {
-      stopApp()
+    shiny::observeEvent(input$cancel, {
+      shiny::stopApp()
     })
   }
   
-  viewer <- dialogViewer(
-    "New Quarto Page Generator",
-    width = 520,
-    height = 500
-  )
-  
-  runGadget(
-    ui,
-    server,
-    viewer = viewer
-  )
+  shiny::runGadget(ui, server, viewer = shiny::dialogViewer("Create Quarto Page", width = 450, height = 480))
 }
