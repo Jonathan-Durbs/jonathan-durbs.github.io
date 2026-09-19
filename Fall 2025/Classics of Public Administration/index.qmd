@@ -1,0 +1,6 @@
+---
+title: "Classics of Public Administration"
+format: html
+---
+
+<embed src="Classics of Public Administration.pdf" type="application/pdf" width="100%" height="100%" />

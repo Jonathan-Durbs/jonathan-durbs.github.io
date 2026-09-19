@@ -1,0 +1,12 @@
+---
+title: "NIU Tomb of Annihalation West Marches"
+toc: true
+toc-title: Contents
+toc-location: left
+---
+
+## Intro
+
+I am a member of the NIU Tabletop Gaming Club where I primarily serve as a player in the West Marches campaign. This semester we are playing through The Tomb of Annihalation D&D 5e Campaign set on the jungle peninsula of Chult. My primary character in this campaign is [Jean Harnetiaux](./Character Sheet/index.qmd) who is a high elf bard formerly under the Ship Kurth in the City of Sails, Luskan.
+
+This page will serve as the hub for all my game play experiences including weekly session logs and hopefully an informal wiki-page.

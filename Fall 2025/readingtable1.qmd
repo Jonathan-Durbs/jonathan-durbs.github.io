@@ -1,0 +1,60 @@
+---
+title: "readingtable1"
+format: html
+---
+
+| Week | Course | Reading Information | Completion |
+|------------|------------|-------------------------------------|------------|
+| <a name="week-1.1"></a> 1 | PSPA 600 | ST: [Preface](https://www.captainsblog.site/Fall%202025/The%20Promise%20of%20Public%20Service%20Ideas%20and%20Examples/The%20Promise%20of%20Public%20Service%20Ideas%20and%20Examples.pdf#a.indd%3Aforeword-001) & [Chapter 1 – The Oath and the Opportunity](https://www.captainsblog.site/Fall%202025/The%20Promise%20of%20Public%20Service%20Ideas%20and%20Examples/The%20Promise%20of%20Public%20Service%20Ideas%20and%20Examples.pdf#a.indd%3Abook-part-002) | **X**|
+| 1 | PSPA 600 | [Box: Public Service Values, Chapter 1-3](https://www.captainsblog.site/Fall%202025/Public%20Service%20Values/Public%20Service%20Values.pdf#%5B%7B%22num%22%3A38%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C297.75003%2C694.5%2C0%5D) | **X** |
+| 1 | PSPA 600 | SH: 1st & 2nd Overviews in Classics [ (p 3–15) ](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=15) and [ (p 85–97) ](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=97) | **X** |
+| 1 | PSPA 600 | [SH: Wilson: “The Study of Administration”](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=47) | **X** |
+| 1 | PSPA 600 | [SH: Goodnow: “Politics and Administration”](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=60) | **X** |
+| 1 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Stivers, Settlement Women and Bureau Men: Constructing a Usable Past for PA | **X** |
+| 2 <a name="week-2.1"></a> | PSPA 600 | [SH: Rosenbloom “PA Theory and Separation of Powers”](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=433) | **X** |
+| 2 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Ethics Codes (ICMA, GFOA, ASPA, ARNOVA) | **X** |
+| 2 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) ICMA, Ethics and Ideals | **X** |
+| 2 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Svara (2014) Who Are the Keepers of the Code? | **X** |
+| 2 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Bromley & Orchard (2016) Managed Morality: The rise of the professional codes of conduct in the US nonprofit sector | **X** |
+| 2 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) McCandless & John C. Ronquillo (2019) Social equity in professional codes of ethics UN Sustainable Develop Goal 16 (targets & indicators) | **X** |
+| 3 <a name="week-3.1"></a>| PSPA 600 | SH: Part 4 Overview, [pp.359-362](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=371) and [pp.368-377](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=380) | **X** |
+| 3 | PSPA 600 | [SH: Weber: Bureaucracy](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=75) | **X** |
+| 3 | PSPA 600 | [SH: NPR, Red Tape to Results](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=526) | **X** |
+| 3 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Bureaucrnpracy and the Imaginal Realm | **X** |
+| 3 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Farazmand Globalization and Public Administration | **X** |
+| 3 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Slaughter, Disaggregated Sovereignty and Accountability | **X** |
+| 3 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Bryson Crosby and Bloomberg, Public Value Governance | **X** |
+| 3 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Bromley and Meyer: They are all organizations: The cultural roots of blurring between sectors | **X** |
+| 3 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Segal: Sandy Springs A Georgia Town Takes the Peoples Business Private | **X** |
+| 4 <a name="week-4.1"></a>| PSPA 600 | [Matthews (2020), With the People: An Idea](https://www.captainsblog.site/Fall%202025/With%20the%20People%20An%20Introduction/With%20the%20People%20An%20Introduction.pdf#page=1) | **X** |
+| 4 | PSPA 600 | [Box: Public Service Values, Chapter 4](https://www.captainsblog.site/Fall%202025/Public%20Service%20Values/Public%20Service%20Values.pdf#%5B%7B%22num%22%3A114%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C297.75003%2C694.5%2C0%5D) | **X** |
+| 4 | PSPA 600 | [SH: Lindblom The Science of Muddling Through](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=184) | **X** |
+| 4 | PSPA 600 | [SH: Kingdon, Agenda, Alternatives, and Public Policy](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=445) | **X** |
+| 4 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Norton Long Power and Administration | **X** |
+| 4 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Six Thinking Hats (TED video) | **X** |
+| 4 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Backward Mapping and Design (video) | **X** |
+| 4 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Ink/Thurmaier, Chs. 1 and 2, Includes Fargo Book: Matthews (2020), With the People: An Idea | **X** |
+| 5 <a name="week-5.1"></a> | PSPA 600 | [SH: Wright Intergovernmental Relations: An Analytical Overview](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=445) | **X** |
+| 5 | PSPA 600 | [BB: ](https://www.c-span.org/video/?185122-1/constitutional-relevance-foreign-court-decisions) Constituional Relevance of Foreign Court Decisions| **X** |
+| 5 | PSPA 600 | [BB: ](https://webcourses.niu.edu/ultra/courses/_355025_1/outline/edit/document/_11028696_1?courseId=_355025_1&view=content&state=view) Ink and Thurmaier Chapters 4 and 11| **X** |
+| 5 | PSPA 600 | [BB: ](https://webcourses.niu.edu/ultra/courses/_355025_1/outline/edit/document/_11028696_1?courseId=_355025_1&view=content&state=view) CRS Report 2017| **X** |
+| 6 <a name="week-6.1"></a>| PSPA 600 | [Box: Public Service Values, Chapter 7](https://www.captainsblog.site/Fall%202025/Public%20Service%20Values/Public%20Service%20Values.pdf#%5B%7B%22num%22%3A194%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C297.75003%2C694.5%2C0%5D) | **X** |
+| 6 | PSPA 600 | [SH: Agranoff Collaborative Networks](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=596) | **X** |
+| 6 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Thurmaier, et al: Alternative Service Delivery (Ch. 7) | **X** |
+| 6 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Thomson and Perry, Collaboration processes | **X** |
+| 6 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Slaughter, Global Government Network | **X** |
+| 7 <a name="week-7.1"></a>| PSPA 600 | [Box: Public Service Values, Chapter 6](https://www.captainsblog.site/Fall%202025/Public%20Service%20Values/Public%20Service%20Values.pdf#%5B%7B%22num%22%3A164%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C297.75003%2C694.5%2C0%5D) | **X** |
+| 7 | PSPA 600 | [SH: Krislov: Representative Bureaucracy](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=351) | **X** |
+| 7 | PSPA 600 | [SH: Thomas: From Affirmative Action to Affirmative Diversity](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=484) | **X** |
+| 7 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Linos More than public service…Diversity in the Police | **X** |
+| 7 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Stivers: So Poor and so Black": Hurricane Katrina, Public Administration, and the Issue of Race | **X** |
+| 7 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Norman-Major Balancing the 4 E’s | **X** |
+| 7 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Frederickson State of Social Equity | **X** |
+| 7 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Weisinger et al: Diversity in the Nonprofit and Voluntary Sector | **X** |
+| 8 <a name="week-8.1"></a> | PSPA 600 | Box: Public Service Values, [Chapter 5](https://www.captainsblog.site/Fall%202025/Public%20Service%20Values/Public%20Service%20Values.pdf#%5B%7B%22num%22%3A139%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C297.75003%2C694.5%2C0%5D) & [Chapter 8](https://www.captainsblog.site/Fall%202025/Public%20Service%20Values/Public%20Service%20Values.pdf#%5B%7B%22num%22%3A215%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C297.75003%2C694.5%2C0%5D) | |
+| 8 | PSPA 600 | [SH: Part 5, Overview (533-542)](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=545) | |
+| 8 | PSPA 600 | [SH Adams and Balfour: In the Face of Admin. Evil](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=567) | |
+| 8 | PSPA 600 | [SH: O’Leary: The Ethics of Dissent: Managing Guerilla Government](https://www.captainsblog.site/Fall%202025/Classics%20of%20Public%20Administration/Classics%20of%20Public%20Administration.pdf#page=579) | |
+| 8 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Dunn and Legge: US Local Government Managers and the Complexity of Responsibility and Accountability in a Democratic System | |
+| 8 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Busuoic: Accountable Artificial Intelligence: Holding Algorithms to Account | |
+| 8 | PSPA 600 | [BB: ](https://webcourses.niu.edu/) Brown and Head: Navigating Tensions in Co-Production: A Missing Link in Leadership for Public Value | |

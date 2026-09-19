@@ -1,0 +1,317 @@
+---
+title: "Fall 2025 Schedule"
+format: html
+editor: source
+---
+
+<a class="btn btn-link" data-bs-toggle="collapse" href="#firsthalf-info" role="button" aria-expanded="false" aria-controls="firsthalf-info">First Eight Weeks</a>
+
+<div class="collapse" id="firsthalf-info">
+
+| Assignment Schedule |   |   |   |   | | |
+|--------------|--------------|----------------|--------------|--------------| --- | -- |
+| Week | Date | Class | Type | Task | Grade Share | Completion |
+| 1 | 8/19 | PSPA 600 | General Assignment | [Reading Summary](#week-1.1) | 0.625%  | 0.625% |
+| 1 | 8/25 | PSPA 600 | Individual Course Project | Policy Statement | 5% | 5% |
+| 2 | 9/26 | PSPA 600 | General Assignment | [Reading Summary](#week-2.1) | 0.625% | 0.625% |
+| 3 | 9/2 | PSPA 600 | General Assignment | [Reading Summary](#week-3.1) | 0.625% | 0.625% |
+| 3 | 9/8 | PSPA 600 | General Assignment | Ethics Statement | 10% | 10% |
+| 4 | 9/9 | PSPA 600 | General Assignment | [Reading Summary](#week-4.1) | 0.625% | 0.625% |
+| 4 | 9/15 | PSPA 600 | Individual Course Project | Annotated Outline | 20% | 20% |
+| 5 | 9/16 | PSPA 600 | General Assignment | [Reading Summary](#week-5.1) | 0.625% | 0.625% |
+| 5 | 9/22 | PSPA 600 | General Assignment | DiSC Analysis | 5% | 5% |
+| 6 | 9/23 | PSPA 600 | General Assignment | [Reading Summary](#week-6.1) | 0.625% | 0.625% |
+| 6 | 9/29 | PSPA 600 | General Assignment | Digital Portfolio | 10% | 10% |
+| 7 | 9/30 | PSPA 600 | General Assignment | [Reading Summary](#week-7.1) | 0.625% | 0.625% |
+| 8 | 10/6 | PSPA 600 | General Assignment | Individual Writing Assignment | 10% | |
+| 8 | 10/7 | PSPA 600 | General Assignment | [Reading Summary](#week-8.1) | 0.625% | |
+| 8 | 10/7 | PSPA 600 | Group Course Project | Policy Brief Paper and Memo | 20% | |
+| 8 | 10/7 | PSPA 600 | Group Course Project | Policy Brief Presentation | 20% | |
+
+## Midterm 1 Reading Schedule
+
+<!-- Load the readingtable HTML into a hidden container and then build a sortable table -->
+<div id="source-container1" style="display:none;"></div>
+<div id="table-container1"></div>
+
+<!-- simple stylesheet for table -->
+<style>
+  table.sortable { border-collapse: collapse; width:100%; }
+  table.sortable th, table.sortable td { border:1px solid #ddd; padding:8px; text-align:left; }
+  table.sortable th { cursor:pointer; background:#f2f2f2; }
+  .asc::after { content: " ▲"; } .desc::after { content: " ▼"; }
+</style>
+
+<!-- Fetch the rendered readingtable1.html and build a sortable table -->
+<script>
+(async function(){
+  try {
+    // Adjust filename if your output file is different
+    const resp = await fetch("readingtable1.html");
+    if(!resp.ok) throw new Error("Could not load readingtable1.html");
+    const text = await resp.text();
+    // Parse and find the first table in the rendered page
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(text, "text/html");
+    const srcTable = doc.querySelector("table");
+    if(!srcTable) {
+      document.getElementById("table-container1").innerText = "No table found in readingtable1.html";
+      return;
+    }
+
+    // Clone table and append to container
+    const table = srcTable.cloneNode(true);
+    table.classList.add("sortable");
+    document.getElementById("table-container1").appendChild(table);
+
+    // Make columns sortable
+    const getCellValue = (tr, idx) => {
+      const cell = tr.children[idx];
+      return cell ? cell.innerText.trim() : "";
+    };
+
+    const comparer = (idx, asc) => (a, b) => {
+      const v1 = getCellValue(asc ? a : b, idx);
+      const v2 = getCellValue(asc ? b : a, idx);
+      // Try numeric compare first
+      const n1 = parseFloat(v1.replace(/[^0-9.\-]/g,""));
+      const n2 = parseFloat(v2.replace(/[^0-9.\-]/g,""));
+      if(!isNaN(n1) && !isNaN(n2)) return n1 - n2;
+      return v1.localeCompare(v2, undefined, {numeric:true, sensitivity:'base'});
+    };
+
+    const ths = table.tHead ? Array.from(table.tHead.rows[0].cells) : Array.from(table.querySelectorAll("tr")[0].cells);
+    ths.forEach((th, idx) => {
+      th.addEventListener("click", () => {
+        const tbody = table.tBodies.length ? table.tBodies[0] : table;
+        const rows = Array.from(tbody.querySelectorAll("tr"));
+        const currentAsc = th.classList.contains("asc");
+        // Clear classes
+        ths.forEach(h => h.classList.remove("asc","desc"));
+        th.classList.add(currentAsc ? "desc" : "asc");
+        rows.sort(comparer(idx, !currentAsc));
+        // Re-append sorted rows
+        rows.forEach(r => tbody.appendChild(r));
+      });
+    });
+
+  } catch(err) {
+    console.error(err);
+    document.getElementById("table-container1").innerText = "Error loading table: " + err.message;
+  }
+})();
+</script>
+
+
+</div>
+
+<a class="btn btn-link" data-bs-toggle="collapse" href="#secondhalf-info" role="button" aria-expanded="false" aria-controls="secondhalf-info">Second Eight Weeks</a>
+
+<div class="collapse" id="secondhalf-info">
+
+| Assignment Schedule | | | |       |             |             |
+|-------|----|----|----|----|---|--|
+| Week | Date | Class | Type | Task | Grade Share | Completion |
+| 0 | 10/3 | PSPA 695 | Colloquium | Analysis of Fall Colloquium | 13.33% | |
+| 0 | 10/17 | PSPA 695 | Portfolio | Create a LinkedIn | 6.67% | |
+| 1 | 10/20 | PSPA 630 | Individual | [Attendance, Participation and Readings 1](#week-1.3) | 1.59% | |
+| 1 | 10/21 | PSPA 605 | Attendance & Discussion Participation | [Readings 1](#week-1.2) | 2.5% |  |
+| 2 | 11/3 | PSPA 630 | Individual | [Readings 2](#week-2.3) | 0% | |
+| 2 | 10/28 | PSPA 605 | Attendance & Discussion Participation | [Readings 2](#week-2.2) |2.5% |  |
+| 2 | 10/31 | PSPA 695 | Conference | ICMA Conference Summary | 13.33% | |
+| 2 | 11/1 | PSPA 630 | Conference | ICMA Discussion Board | 3.70% | |
+| 3 | 11/3 | PSPA 630 | Individual | [Attendance, Participation and Readings 3](#week-3.3) | 1.59% | |
+| 3 | 11/3 | PSPA 630 | Public Management | Local Government Profile Memo | 11.11% | | 
+| 3 | 11/4 | PSPA 605 | Attendance & Discussion Participation | [Readings 3](#week-3.2) |2.5% |  |
+| 4 | 11/10 | PSPA 630 | Individual | [Attendance, Participation and Readings 4](#week-4.3) | 1.59% | |
+| 4 | 11/11 | PSPA 605 | Attendance & Discussion Participation | [Readings 4](#week-4.2) |2.5% |  |
+| 4 | 11/10 | PSPA 630 | Team Presentation | Reading Seminar Presentation | 22.22% | |
+| 4 | 11/16 | PSPA 605 | Individual | Individual Paper | 20% | |
+| 5 | 11/17 | PSPA 630 | Individual | [Attendance, Participation and Readings 5](#week-5.3) | 1.59% | |
+| 5 | 11/17 | PSPA 630 | Public Management | Jurisdictional/Taxing Body Overlap | 11.11% | |
+| 5 | 11/18 | PSPA 605 | Attendance & Discussion Participation | [Readings 5](#week-5.2) |2.5% |  |
+| 6 | 11/21 | PSPA 695 | Professional Development | Development Analysis | 13.33% | |
+| 6 | 11/22 | PSPA 695 | Colloquium | Analysis | 13.33% | |
+| 6 | 11/24 | PSPA 630 | Individual | [Attendance, Participation and Readings 6](#week-6.3) | 1.59% | |
+| 6 | 11/25 | PSPA 605 | Attendance & Discussion Participation | [Readings 6](#week-6.2) |2.5% |  |
+| 7 | 12/1 | PSPA 630 | Individual | [Attendance, Participation and Readings 7](#week-7.3) | 1.59% | |
+| 7 | 12/1 | PSPA 630 | Public Management | Public Meeting Observation Memo | 11.11% | |
+| 7 | 12/2 | PSPA 605 | Attendance & Discussion Participation | [Readings 7](#week-7.2) |2.5% |  |
+| 7 | 12/2 | PSPA 605 | Group | Group Paper | 25% | |
+| 7 | 12/5 | PSPA 695 | Portfolio | Create a Digital Portfolio | 13.33% | |
+| 7 | 12/5 | PSPA 695 | Internship | Intern Self Evaluation | 26.67% | |
+| 8 | 12/8 | PSPA 630 | Individual | [Attendance, Participation and Readings 8](#week-8.3) | 1.59% | |
+| 8 | 12/9 | PSPA 605 | Attendance & Discussion Participation | [Readings 8](#week-8.2) |2.5% |  |
+| 8 | 12/8 | PSPA 630 | Final | Final Exam | 29.63% | |
+| 8 | 12/9 | PSPA 605 | Final | Final Presentation |10% |  |
+| 8 | 12/12 | PSPA 605 | Final | Final Paper |25% |  |
+
+## Midterm 2 Reading Schedule
+  
+<!-- Load the readingtable HTML into a hidden container and then build a sortable table -->
+<div id="source-container2" style="display:none;"></div>
+<div id="table-container2"></div>
+
+<!-- simple stylesheet for table -->
+<style>
+  table.sortable { border-collapse: collapse; width:100%; }
+  table.sortable th, table.sortable td { border:1px solid #ddd; padding:8px; text-align:left; }
+  table.sortable th { cursor:pointer; background:#f2f2f2; }
+  .asc::after { content: " ▲"; } .desc::after { content: " ▼"; }
+</style>
+
+<!-- Fetch the rendered readingtable2.html and build a sortable table -->
+<script>
+(async function(){
+  try {
+    // Adjust filename if your output file is different
+    const resp = await fetch("readingtable2.html");
+    if(!resp.ok) throw new Error("Could not load readingtable2.html");
+    const text = await resp.text();
+    // Parse and find the first table in the rendered page
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(text, "text/html");
+    const srcTable = doc.querySelector("table");
+    if(!srcTable) {
+      document.getElementById("table-container2").innerText = "No table found in readingtable2.html";
+      return;
+    }
+
+    // Clone table and append to container
+    const table = srcTable.cloneNode(true);
+    table.classList.add("sortable");
+    document.getElementById("table-container2").appendChild(table);
+
+    // Make columns sortable
+    const getCellValue = (tr, idx) => {
+      const cell = tr.children[idx];
+      return cell ? cell.innerText.trim() : "";
+    };
+
+    const comparer = (idx, asc) => (a, b) => {
+      const v1 = getCellValue(asc ? a : b, idx);
+      const v2 = getCellValue(asc ? b : a, idx);
+      // Try numeric compare first
+      const n1 = parseFloat(v1.replace(/[^0-9.\-]/g,""));
+      const n2 = parseFloat(v2.replace(/[^0-9.\-]/g,""));
+      if(!isNaN(n1) && !isNaN(n2)) return n1 - n2;
+      return v1.localeCompare(v2, undefined, {numeric:true, sensitivity:'base'});
+    };
+
+    const ths = table.tHead ? Array.from(table.tHead.rows[0].cells) : Array.from(table.querySelectorAll("tr")[0].cells);
+    ths.forEach((th, idx) => {
+      th.addEventListener("click", () => {
+        const tbody = table.tBodies.length ? table.tBodies[0] : table;
+        const rows = Array.from(tbody.querySelectorAll("tr"));
+        const currentAsc = th.classList.contains("asc");
+        // Clear classes
+        ths.forEach(h => h.classList.remove("asc","desc"));
+        th.classList.add(currentAsc ? "desc" : "asc");
+        rows.sort(comparer(idx, !currentAsc));
+        // Re-append sorted rows
+        rows.forEach(r => tbody.appendChild(r));
+      });
+    });
+
+  } catch(err) {
+    console.error(err);
+    document.getElementById("table-container2").innerText = "Error loading table: " + err.message;
+  }
+})();
+</script>
+
+</div>
+
+## Spring 2026 Midterm 1
+
+<a class="btn btn-link" data-bs-toggle="collapse" href="#firsthalf-two-info" role="button" aria-expanded="false" aria-controls="firsthalf-two-info">First Eight Weeks</a>
+
+<div class="collapse show" id="firsthalf-two-info">
+
+| Assignment Schedule | | | |       |             |             |
+|-------|----|----|----|----|---|--|
+| Week | Date | Class | Type |     Task | Grade Share | Completion |
+| 1 | 1/12 | PSPA 607 | Individual | CITI Certificate | 3 | |
+| 2 | 1/19 | PSPA 607 | Individual | Concept Map | 10 |  |
+| 3 | 1/26 | PSPA 607 | Team |  Workplace Logic Model | 15 |  |
+| 4 | 2/2  | PSPA 607 | Team |  Performance Indicator for Logic Model | 10 |  |
+| 5 | 2/9  | PSPA 607 | Team |  Research Model Using CSS | 15 |  |
+| 6 | 2/16 | PSPA 607 | Team |  Conceptualization & Measurement Using CSS | 10 |  |
+| 7 | 2/23 | PSPA 607 | Team |  Develop a Survey | 15 |  |
+| 8 | 3/2  | PSPA 607 | Team |  Final Research Proposal & Presentation | 17 |  |
+| NA | NA | PSPA 607 | Individual | Attendance & Participation | 5 |  | 
+
+<!-- Load the readingtable HTML into a hidden container and then build a sortable table -->
+<div id="source-container3" style="display:none;"></div>
+<div id="table-container3"></div>
+
+<!-- simple stylesheet for table -->
+<style>
+  table.sortable { border-collapse: collapse; width:100%; }
+  table.sortable th, table.sortable td { border:1px solid #ddd; padding:8px; text-align:left; }
+  table.sortable th { cursor:pointer; background:#f2f2f2; }
+  .asc::after { content: " ▲"; } .desc::after { content: " ▼"; }
+</style>
+
+<!-- Fetch the rendered readingtable3.html and build a sortable table -->
+<script>
+(async function(){
+  try {
+    // Adjust filename if your output file is different
+    const resp = await fetch("readingtable3.html");
+    if(!resp.ok) throw new Error("Could not load readingtable3.html");
+    const text = await resp.text();
+    // Parse and find the first table in the rendered page
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(text, "text/html");
+    const srcTable = doc.querySelector("table");
+    if(!srcTable) {
+      document.getElementById("table-container3").innerText = "No table found in readingtable3.html";
+      return;
+    }
+
+    // Clone table and append to container
+    const table = srcTable.cloneNode(true);
+    table.classList.add("sortable");
+    document.getElementById("table-container3").appendChild(table);
+
+    // Make columns sortable
+    const getCellValue = (tr, idx) => {
+      const cell = tr.children[idx];
+      return cell ? cell.innerText.trim() : "";
+    };
+
+    const comparer = (idx, asc) => (a, b) => {
+      const v1 = getCellValue(asc ? a : b, idx);
+      const v2 = getCellValue(asc ? b : a, idx);
+      // Try numeric compare first
+      const n1 = parseFloat(v1.replace(/[^0-9.\-]/g,""));
+      const n2 = parseFloat(v2.replace(/[^0-9.\-]/g,""));
+      if(!isNaN(n1) && !isNaN(n2)) return n1 - n2;
+      return v1.localeCompare(v2, undefined, {numeric:true, sensitivity:'base'});
+    };
+
+    const ths = table.tHead ? Array.from(table.tHead.rows[0].cells) : Array.from(table.querySelectorAll("tr")[0].cells);
+    ths.forEach((th, idx) => {
+      th.addEventListener("click", () => {
+        const tbody = table.tBodies.length ? table.tBodies[0] : table;
+        const rows = Array.from(tbody.querySelectorAll("tr"));
+        const currentAsc = th.classList.contains("asc");
+        // Clear classes
+        ths.forEach(h => h.classList.remove("asc","desc"));
+        th.classList.add(currentAsc ? "desc" : "asc");
+        rows.sort(comparer(idx, !currentAsc));
+        // Re-append sorted rows
+        rows.forEach(r => tbody.appendChild(r));
+      });
+    });
+
+  } catch(err) {
+    console.error(err);
+    document.getElementById("table-container3").innerText = "Error loading table: " + err.message;
+  }
+})();
+</script>
+
+
+

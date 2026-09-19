@@ -1,0 +1,20 @@
+---
+title: "Website"
+format: html
+---
+
+## Configuration:
+Currently this is the one major service which is a configuration oddball. Rather than using a docker container with a proxy pass, this site is currently being served by the base metal Nginx service handling the reverse proxy and proxy passing for other services. It does still serve the files in the docker volumes directory
+
+## Working Features
+- Simple edits (parity) with RStudio Server website configuration.
+_ Simple to push updates from RStudio Server website files to the too be served website files.
+- Create MPA Assignment Table with comprehensive assignment hyperlinking.
+- Create logins to access certain pages.
+
+## Changes to be made:
+- Flatten navigation (fewer clicks to get around)
+
+## Ongoing Maintenance:
+- Ensure accuracy of phrasing, grammer, and information on website.
+- Syllabus -> MPA Assignment Table parity

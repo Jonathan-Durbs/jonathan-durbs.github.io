@@ -1,0 +1,6 @@
+---
+title: "The Promise of Public Service Ideas and Examples"
+format: html
+---
+
+<embed src="The Promise of Public Service Ideas and Examples.pdf" type="application/pdf" width="100%" height="100%" />

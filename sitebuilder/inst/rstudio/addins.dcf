@@ -1,0 +1,9 @@
+Name: Create Quarto Page
+Description: Scaffold a new Quarto post or sub-page with formatted YAML.
+Binding: create_quarto_page
+Interactive: true
+
+Name: Publish Quarto Site
+Description: Render Quarto site to docs/ and set web server permissions.
+Binding: publish_site
+Interactive: false

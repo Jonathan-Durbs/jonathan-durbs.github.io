@@ -15,8 +15,12 @@ website:
     left:
       - text: "Projects"
         href: projects/index.qmd
+      - text: "Fall 2025 MPA"
+        href: Fall 2025/index.qmd
       - text: "Fun Stuff"
         href: fun_stuff/index.qmd
+      - text: "Coffee"
+        href: coffee/index.qmd
       - text: "CV"
         href: cv/index.qmd
       - text: "About"

@@ -7,6 +7,9 @@ toc-location: left
 
 Like any of you, I don't only do research, I do other things! This is where I keep session notes from D&D, pictures of miniature painting, woodworking projects, non-research focused coding projects, and other random stuff.
 
+## [NIU Tomb of Annihalation West Marches](./NIU Tomb of Annihalation West Marches/index.qmd)
+I am a member of the NIU Tabletop Gaming Club where I primarily serve as a player in the West Marches campaign. This semester we are playing through The Tomb of Annihalation D&D 5e Campaign set on the jungle peninsula of Chult. My primary character in this campaign is [Jean Harnetiaux](./NIU Tomb of Annihalation West Marches/Character Sheet/index.qmd) who is a high elf bard formerly under the Ship Kurth in the City of Sails, Luskan.
+
 
 ## [Small Improvements](./Small and Systems Improvements/index.qmd)
 

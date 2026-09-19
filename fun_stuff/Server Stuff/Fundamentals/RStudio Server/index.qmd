@@ -1,0 +1,16 @@
+---
+title: "RStudio Server"
+format: html
+---
+
+## Configuration: 
+
+This is rather simple. The server is running an RStudio Server docker container as described in [Fundamentals](./../index.qmd). Users are created as users of the RStudio environment; that is, entering the docker container shell and using adduser or deluser will create or remove a user from RStudio. Due to how I handle updates and the like, RStudio is quite sensitive to home directories and permissions, make sure that the user and their home directory exist and that they have permissions for the home directory.
+
+## Updates to be made:
+- Get Python and every potentially useful package installed now so that I don't need to sit around and wait for stuff to install. 
+- Organize the file system. 
+- Create a CLI tool that will enable the easy updating/transfer of edits made in RStudio Server to be adopted by the Shiny Server or website. 
+
+## Implimented Features:
+- One Time Passwords using the built in PAM module, OTP are the primary password which is a little annoying

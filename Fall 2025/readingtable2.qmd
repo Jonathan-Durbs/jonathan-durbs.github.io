@@ -1,0 +1,82 @@
+---
+title: "readingtable2"
+format: html
+---
+
+| Week | Course | Reading Information | Completion |
+|------------|------------|-------------------------------------|------------|
+| 1 <a name="week-1.3"> | PSPA 630 | [Governing the Metropolitan Region Chapter 1](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A36%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.500008%2C720%2C0%5D) | |
+| 1 | PSPA 630 | [Governing the Metropolitan Region Chapter 2](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A54%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.452507%2C720%2C0%5D) | |
+| 1 | PSPA 630 | Stephans and Wikstrom (2007): [American Intergovernmental Relations]() | |
+| 1 | PSPA 630 | Martin (1990): [Running City Hall]() | |
+| 1 | PSPA 630 | Bowman (2017): [The State-Local Government(s) Conundrum]() | |
+| 1 | PSPA 630 | Deslatte (2015): [Municipal Charters]() | |
+| 1 <a name="week-1.2"></a>| PSPA 605 | [Denhardt Chapter 1](https://www.captainsblog.site/Fall%202025/MHBPNO.pdf#%5B%7B%22num%22%3A65%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C72%2C842%2Cnull%5D) |  |
+| 1 | PSPA 605 | [BB: Rainey]() |  |
+| 1 | PSPA 605 |[BB:Rainey & Bozeman]()  |  |
+| 1 | PSPA 605 | [BB: Burns & Stalker]() |  |
+| 2 <a name="week-2.3"> | PSPA 630 | [Governing the Metropolitan Region Chapter 11](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A294%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.500008%2C720%2C0%5D) | |
+| 2 | PSPA 630 | [More than Mayor or Manager Chapter 1](https://captainsblog.site/Fall%202025/MTMM.pdf#%5B%7B%22num%22%3A601%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C-99%2C621%2C1%5D) | |
+| 2 | PSPA 630 | [More than Mayor or Manager Chapter 12](https://captainsblog.site/Fall%202025/MTMM.pdf#%5B%7B%22num%22%3A182%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C-99%2C621%2C1%5D) | |
+| 2 | PSPA 630 | [More than Mayor or Manager Chapter 16](https://captainsblog.site/Fall%202025/MTMM.pdf#%5B%7B%22num%22%3A70%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C-99%2C621%2C1%5D) | |
+| 2 | PSPA 630 | Blair (1986): [Chapter 5]() | |
+| 2 | PSPA 630 | Blair (1986): [Chapter 6]() | |
+| 2 | PSPA 630 | Svara (1990): [Chapter 1]() | |
+| 2 <a name="week-2.2"></a>| PSPA 605 | [Denhardt Chapter 4](https://www.captainsblog.site/Fall%202025/MHBPNO.pdf#%5B%7B%22num%22%3A319%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C72%2C842%2Cnull%5D) |  |
+| 2 | PSPA 605 | [BB: Taylor]() |  |
+| 2 | PSPA 605 | [BB: Weber]() |  |
+| 2 | PSPA 605 | [BB: Bakker et al.]() |  |
+| 3 <a name="week-3.3"> | PSPA 630 | [Governing the Metropolitan Region Chapter 3](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A77%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.452507%2C720%2C0%5D) | |
+| 3 | PSPA 630 | [Governing the Metropolitan Region Chapter 4](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A102%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.452507%2C720%2C0%5D) | |
+| 3 | PSPA 630 | [Governing the Metropolitan Region Chapter 5](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A131%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.452507%2C720%2C0%5D) | |
+| 3 | PSPA 630 | Hendrick and Yu Shi (2015): [Macro-Level Determinants of Local Governmental Interaction]() | |
+| 3 | PSPA 630 | Howell-Moroney (2008): [The Tieabout Hypothesis]() | |
+| 3 | PSPA 630 | Feilock (2009): [Metropolitan Governance and Institutional Collective Action]() | |
+| 3 | PSPA 630 | Svara (1990): Chatper 7 | |
+| 3 <a name="week-3.2"></a>| PSPA 605 | [Denhardt Chapter 6](https://www.captainsblog.site/Fall%202025/MHBPNO.pdf#%5B%7B%22num%22%3A494%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C72%2C842%2Cnull%5D) |  |
+| 3 | PSPA 605 | [BB: Maslow]() |  |
+| 3 | PSPA 605 | [BB: McGregor]() |  |
+| 3 | PSPA 605 | [BB: Herzberg]() |  |
+| 3 | PSPA 605 | [BB: Lawler]() |  |
+| 4 <a name="week-4.3"> | PSPA 630 | [Governing the Metropolitan Region Chapter 12](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A314%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.452507%2C720%2C0%5D) | |
+| 4 | PSPA 630 | Svara (1985): [Dichotomy and Duality]() | |
+| 4 | PSPA 630 | Montjoy and Watson (1995): [A Case of Reinterpreted Dichotomy]() | |
+| 4 | PSPA 630 | Dunn and Legge (2000): [U.S. Local Government Managers]() | |
+| 4 | PSPA 630 | Arnold (1983): [The Effective Local Government Manager]() | |
+| 4 | PSPA 630 | Carr (2025): [What Have we Learned About the Performance of Council-Manager Government?]() | |
+| 4 <a name="week-4.2"></a>| PSPA 605 | [Denhardt Chapter 10](https://www.captainsblog.site/Fall%202025/MHBPNO.pdf#%5B%7B%22num%22%3A885%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C72%2C842%2Cnull%5D) |  |
+| 4 | PSPA 605 | [BB: Ryan & Deci]() |  |
+| 4 | PSPA 605 | [BB: Locke & Latham]() |  |
+| 4 | PSPA 605 | [BB: Perry & Wise]() |  |
+| 5 <a name="week-5.3"> | PSPA 630 | [Governing the Metropolitan Region Chapter 6](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A163%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.452507%2C720%2C0%5D) | |
+| 5 | PSPA 630 | [Governing the Metropolitan Region Chapter 10](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A273%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.500008%2C720%2C0%5D) | |
+| 5 | PSPA 630 | Lee, Feiock, and Lee (2012): [Competitors and Cooperators]() | |
+| 5 | PSPA 630 | Nalbandian and Frederickson (2002): [Chapter 2]() | |
+| 5 | PSPA 630 | Gerber, henry, and Lubell (2013): [Political Homophily and Collaboration in Regional Planning Networks]() | |
+| 5 <a name="week-5.2"></a>| PSPA 605 | [Denhardt Chapter 7](https://www.captainsblog.site/Fall%202025/MHBPNO.pdf#%5B%7B%22num%22%3A571%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C72%2C842%2Cnull%5D) |  |
+| 5 | PSPA 605 | [BB: Hogan et al.]() |  |
+| 5 | PSPA 605 | [BB: Van Wart]() |  |
+| 5 | PSPA 605 | [BB: Yukl]() |  |
+| 6 <a name="week-6.3"> | PSPA 630 | [Municipal Shared Services](https://captainsblog.site/Fall%202025/MSSC.pdf) | |
+| 6 | PSPA 630 | Herfertz, Warner, and Vigoda-Gadot (2012): [Privatization and Intermunicipal Contracting]() | |
+| 6 | PSPA 630 | Nalbandian and Rederickson: [Chapter 10]() | |
+| 6 <a name="week-6.2"></a>| PSPA 605 | [Denhardt Chapter 8](https://www.captainsblog.site/Fall%202025/MHBPNO.pdf#%5B%7B%22num%22%3A688%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C72%2C842%2Cnull%5D) |  |
+| 6 | PSPA 605 | [BB: Pfeffer]() |  |
+| 6 | PSPA 605 | [BB: Trice & Beyer]() |  |
+| 6 | PSPA 605 | [BB: Hofstede]() |  |
+| 7 <a name="week-7.3"> | PSPA 630 | [Governing the Metropolitan Region Chapter 7](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A191%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.452507%2C720%2C0%5D) | |
+| 7 | PSPA 630 | [Governing the Metropolitan Region Chapter 8](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A217%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.452507%2C720%2C0%5D) | |
+| 7 | PSPA 630 | [Governing the Metropolitan Region Chapter 9](https://captainsblog.site/Fall%202025/GMR.pdf#%5B%7B%22num%22%3A241%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C76.500008%2C720%2C0%5D) | |
+| 7 | PSPA 630 | Leland, Suzanne, and Thurmaier (2014): [Political and Functional Local Government Consolidation]() | |
+| 7 | PSPA 630 | Dougherty and Easton (2011): [Appointed Public Volunteer Boards]() | |
+| 7 | PSPA 630 | McCabe (2011): [Homeowners Associations as Private Governments]() | |
+| 7 | PSPA 605 <a name="week-7.2"></a>| [Denhardt Chapter 11](https://www.captainsblog.site/Fall%202025/MHBPNO.pdf#%5B%7B%22num%22%3A1009%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C72%2C842%2Cnull%5D) |  |
+| 7 | PSPA 605 | [BB: Katz & Kahn]() |  |
+| 7 | PSPA 605 | [BB: Rainey]() |  |
+| 8 <a name="week-8.3"> | PSPA 630 | Arnold, et al. (1983): [Chapter 2]() | |
+| 8 | PSPA 630 | Kathi and Cooper (2005): [Democratizing the Administrative State]() | |
+| 8 | PSPA 630 | Banovetz (1993): [Cases in Decision Making]() | |
+| 8 | PSPA 630 | Banovetz (1998): [Cases in Decision Making]() | |
+| 8 <a name="week-8.2"></a>| PSPA 605 | [Denhardt Chapter 12](https://www.captainsblog.site/Fall%202025/MHBPNO.pdf#%5B%7B%22num%22%3A1103%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C72%2C842%2Cnull%5D) |  |
+| 8 | PSPA 605 | [BB: Senge]() |  |
+| 8 | PSPA 605 | [BB: Fernandez & Rainey]() |  |

@@ -5,9 +5,23 @@ toc-title: Contents
 toc-location: left
 ---
 
+## Questions of Public Administration
+
+Since joining the Master's of Public Administration program at NIU in Fall 2025, I have been more thoroughly considering questions concerning democracy and representation at the local level as well as the proliferation of policy
+
+[Quality of Local Representation](./Quality of Local Representation/index.qmd)
+
+The following observation served as the initial motivating idea: College students seem to occupy a socioeconomic position somewhere between the established land owning which makes up municipal boards core constituency and that of renters/day workers.
+
+
+
+[Policy Proliferation](./Policy Proliferation/index.qmd)
+
+The Goal of this project is to identify under what circumstances novel policies come about, how novel policies proliferate, and how polices proliferate between novel contexts.
+
 ## MPSA 2025 Paper
 
-This paper will argue that many variables in dyadic regression could be improved in a reasonably parsimonious way to better measure the variation in the magnitude of network effects. This paper will focus on Alliance Networks in a continuation to the work of Dr. Leeds and Dr. Johnson. The key to this first paper will be in demonstrating the available variation in alliance integration which the established theory literature posits should alter the effect of being an alliance member. Since the paper is not complete, below is an interactive network map which is the foundation for the paper.
+This paper argued that many variables in dyadic regression can be altered in reasonably simple ways to better account for variation in alliance strength based off the number of second degree alliances. Below is an interactive network map which is the foundation for the paper.
 
 <div style="overflow: hidden; position: relative; width: 100%; height: 100%;">
   <iframe src="https://jonathan-durbin.shinyapps.io/AllianceNetworkMaps/" 
