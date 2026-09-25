@@ -1,0 +1,15 @@
+---
+title: "Uses"
+author: "Jonathan"
+date: "2026-09-25"
+categories:
+  - "Blog"
+  - "Maintained"
+draft: false
+---
+
+This page will be where my general blog will live.
+This is meant to serve as a repository of my workflow, general thoughts and approach to my work.
+
+The first post and one I will generally prioritize for maintenance is my [Uses](./uses/index.qmd) page.
+

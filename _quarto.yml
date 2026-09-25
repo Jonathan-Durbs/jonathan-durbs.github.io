@@ -17,6 +17,8 @@ website:
         href: projects/index.qmd
       - text: "Fun Stuff"
         href: fun_stuff/index.qmd
+      - text: "Blog"
+        href: posts/index.qmd
       - text: "Coffee"
         href: coffee/index.qmd
       - text: "CV"
