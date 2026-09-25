@@ -6,9 +6,9 @@ execute:
   freeze: false  # never re-render during project render
 engine: knitr 
 resources:
-  - "jean harnetiaux.pdf"
+  - "../../../pdfs/jean harnetiaux.pdf"
 cv:
-  pdf: "jean harnetiaux.pdf"
+  pdf: "../../../pdfs/jean harnetiaux.pdf"
 ---
 
 ```{css echo=FALSE}

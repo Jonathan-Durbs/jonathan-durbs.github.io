@@ -2,8 +2,8 @@ Package: sitebuilder
 Type: Package
 Title: Custom RStudio Addins for Captainsblog Quarto Site
 Version: 0.1.0
-Author: User
-Maintainer: User <user@example.com>
+Author: Jonathan
+Maintainer: Jonathan <Jonathan_durbin@hotmail.com>
 Description: RStudio addins to scaffold new Quarto posts and publish pre-rendered Quarto site files to Docker web server volume.
 License: MIT
 Encoding: UTF-8

@@ -1,0 +1,14 @@
+---
+title: "Uses"
+author: "Jonathan"
+date: "2026-09-25"
+categories:
+  - "Software"
+  - "Hardware"
+  - "Blog"
+  - "Maintained"
+draft: true
+---
+
+Write your content here...
+

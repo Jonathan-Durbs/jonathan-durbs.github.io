@@ -15,8 +15,6 @@ website:
     left:
       - text: "Projects"
         href: projects/index.qmd
-      - text: "Fall 2025 MPA"
-        href: Fall 2025/index.qmd
       - text: "Fun Stuff"
         href: fun_stuff/index.qmd
       - text: "Coffee"
@@ -46,6 +44,8 @@ website:
 project:
   type: website
   output-dir: docs
+  resources: 
+    - "pdfs/*.pdf"
 
   preview: 
     port: 22222
