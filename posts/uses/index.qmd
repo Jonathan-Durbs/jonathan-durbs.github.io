@@ -8,7 +8,108 @@ categories:
   - "Blog"
   - "Maintained"
 draft: false
+toc: true
 ---
 
-Write your content here...
+A relatively up-to-date listing of all the stuff I use to get things done. Inspired by [Dr. Goodman](https://www.cgoodman.com/blog/2026-01-01-uses/), [Uses This](https://usesthis.com/) and [App Defaults](https://defaults.rknight.me/).
 
+------------------------------------------------------------------------
+
+## Hardware
+
+This is all the hardware that I utilize, devices, their components and accessories.
+
+::: panel-tabset
+### Devices
+- Server (HomeLab): In Southern Illinois at my parents' house (yay, I don't pay the electrical). This is the primary workhorse of all my compute. Any selfhosted services such as websites, RStudio Server etc... run off this. I have two regrets with the HomeLab, I didn't start earlier and I didn't move faster (I would like to go full selfhosted XaaS but I am storage constrained).
+  - Ryzen 5600X
+  - RTX 2000 ADA 16GB
+  - 64GB ECC RAM
+  
+- Desktop: In the living room, used for watching media and playing video games.
+  - Threadripper 1920x
+  - RTX 2060 SUPER
+  - 16GB RAM
+  
+- Samsung S20 Ultra: It is a phone that works
+
+- Microsoft Surface Laptop 7th Edition: I was curious about Arm on Windows and needed a new laptop. It serves as my primary workhorse with my using it to remote in or use self-hosted web services for compute tasks on the homelab or into the living room desktop for gaming.
+
+
+
+### Accessories
+- Keychron M5 (**mouse**): My first vertical mouse, it is amazing.
+
+- NIZ Plum Atom 68 Electro-Capacitive (**keyboard**): Topre inspired switches I love it, most would probably dislike it.
+
+- WB7022 (**webcam**): It is a great camera... if it detected full USB bandwidth. It required USB 3.0+ for HDR, 4k etc... and it simply doesn't detect that so I am framerate, resolution and feature locked. Yes I have tried that fix.
+
+- **Audio Equipment**: I purchased all of this six years ago and have scarcely looked back
+  - Drop + HiFiMan HE-X4 (**headphone**): Great, cheap, open-ear planar magnetics with a neutral (tunable) signature.
+  - Schitt Stack (**amp & dac**): Great, relatively cheap.
+  - Scarlett Solo Gen 2 (**XLR Interface**): Good enough and cheap
+  - Shure SM57-LC (**microphone**): I did low brass for drum corps, marching band, concert band... I needed something that could record my practice and not sound awful for voice (it is fine, as always, positioning is key).
+  - Sennheiser HD 4.50 BTNC (**wireless headphones**): Cheap and good enough.
+  
+- Cable Matters 107054 (**laptop doc**): One of the only docs with a sensible number of USB A ports (so many have a weird number of USB C and media ports) though I think one of the USB chipsets is dead because the top two USB 3.2 ports no longer function... I've had it just over a year.
+
+- JetKVM (**KVM**): Sometimes SSH just isn't good enough/I want to test services locally. HDMI is very finicky and oftentimes simply doesn't work... defeating my entire purpose of having it.
+
+- **Monitor**: Some hand-me-down LG OLED, it works!
+
+- GL-BE9300 (**router**): It is an amazing router with plugin support
+
+:::
+
+## Software
+
+::: panel-tabset
+
+### Server (HomeLab)
+- Ubuntu (**OS**): It works and is reasonably lightweight.
+
+- Cloudflare (**DNS**): After two years I have finally surrendered to the long death that all system administrators eventually submit to: Cloudflare. I have decided it was simply unnecessary/irresponsible to maintain open ports to the WAN and while solutions such as tailscale could work for certain services, it would not for all. This paired with recent updates to SSL certification and encryption needs has led me to shift to Cloudflared Tunnels for simplified DNS management, access management, and encryption.
+
+- Docker Compose (**containerization**): Brilliant, love it, no notes.
+  - Professional Website (**web server**): GRAV CMS docker image, mostly defaul
+  - This Website (**web server**): NGinx serving static HTML made using...
+  - RStudio Server (**IDE**): Brilliant, amazing, wish I didn't need a rather silly kludge to add 2FA to the Community Edition though. It does seem all the cool social scientists are actually moving to Positron, I guess it is python native so works better for a lot of emerging data analysis methods than RStudio so I am going to check it out. I just find something off putting about it using SSH for remote compute.
+  - Shiny Server (**interactive services**): My maps, my beautiful, beautiful interactive map! I should probably just us obsJS or whatever to wrap my R code.
+  - Mastodon (**social media**): Just for fun.
+  - **Minecraft**: Of course.
+  - **Traefik**: Brilliant, love it, no notes.
+  
+- **Bare Metal**: I avoid it but sometimes I don't want to bother with a container and just run code on the server host directly
+
+- BlueHost (**DNS**): I would be remiss not to mention my preferred DNS provider, it works and mostly gets out of the way.
+
+### Laptop
+- Windows 11 (**OS**): Dear god, someone save me... This is my biggest regret regarding getting a laptop with Snapdragon X Elite.
+
+- Firefox (**browser**): It isn't pure spyware and is what I use to do most of my coding via RStudio Server running on the HomeLab
+
+- Zotero 10 (**notes**): Brilliant, love it, I just installed it 9/24/2026 and have no clue how I made it this far without it. I added the amazing Zotero OCR plugin which utilizes Tesseract and Better Notes for reading summary templates, absolutely stunning how well it works.
+
+- 1Password (**password management**): Amazing, it just works which is all I could possibly ask for a password manager.
+
+- PIA (**VPN**): It just works and has proper flow control.
+
+- Office Suite (**productivity**): It is what NIU uses and I have forever, I am looking at NextCloud but only if I can fully and truly selfhost it.
+
+- Outlook (**email**): Actually quite a good email client, minimal AI bs, good workflow configuration and decent multi-account support.
+
+- RStudio (**IDE & writing**): For those times when I am too lazy to login to RStudio Server or am troubleshooting.
+
+- OBS (**AV management**): Virtual displays and audio sourcing works quite well, I also use it occasionally for super low FPS recordings of my D&D sessions for future reference. 
+
+- Stremio (**media**): I absolutely only use it as a media management and do not make use of any additional plugins or other utilities to source media.
+
+### Desktop (Living Room)
+
+- CacheOS (**OS**): Lightweight, easy to use, and highly customizable.
+
+- PIA (**VPN**): It just works and has proper flow control.
+
+- Stremio (**media**): I absolutely only use it as a media management and do not make use of any additional plugins or other utilities to source media.
+
+:::

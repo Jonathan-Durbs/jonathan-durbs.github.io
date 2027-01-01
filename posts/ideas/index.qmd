@@ -1,0 +1,103 @@
+---
+title: "Ideas"
+author: "Jonathan"
+date: "2026-12-11"
+categories:
+  - "Ideas"
+  - "Writing"
+draft: true
+---
+
+This page exists to provide a list of writing prompts.
+These are essays, opinion pieces, and even academic articles that I think ought to be written but haven't had the time, inclination, or ability to write.
+With that in mind, I think these should exist and people should be talking about the ideas so feel free to pillage and plunder as desired.
+
+------------------------------------------------------------------------
+
+## "Politics" Is Not a Naughty Word
+
+This would be a series which emphasizes that politics is not some bad thing or even a necessary evil but instead a healthy activity.
+A prominent definition of politics is that it is the process by which we decide who should receive what, when.
+In a social democracy, engaging in politics is not some nasty earthly endevour, but instead the process by which we ensure resources are distributed in equitable, pro-social ways.
+The people at the top of these organizations and structures oftentimes emphasize the importance of appearing non-political and especially non-partisan, but in so doing they insult the public.
+Furthermore, it is an fundamentally flawed idea to protect democracy by reducing participation.
+That would be the basis of the entire series and the first piece.
+
+The following articles would focus on particular types of actors:
+  - Elected Officials love to state they aren't politicians as if that is a good thing.
+  - Local Governments hate to be seen engaging in politics and will go to nearly any length to avoid the perception.
+  - Local Government Employees are conditioned by professional organizations to not engage in politics, let alone parties.
+  
+And so on, but you get the idea and the idea of this is that I am not writing the articles, so have at it!
+
+## The Fecklessness of Illinois Local Government and Municipal League
+
+### Alternatively: The Learned Helplessness of Local Government
+
+I do not know about other states, but Illinois municipalities and IML are scared shitless of the idea they might have authority.
+The Illinois local government industrial complex is constantly complaining both about how little power it has as well as how much authority and then responsibilities they are being given.
+This series of articles is about that.
+
+A few quick examples of municipal governments complaining about their lack of power:
+  - Limited ability to go into debt
+  - Limited ability to higher abusers as police officers
+  - Limited ability to descriminate upon low income households
+  - Shrinking ability to oppose clean energy
+  - Shrinking ability to oppose affordable housing
+  
+And likewise for complaining about how much power they have:
+  - Ability to determine grocery sales tax
+  - Ability to set property tax rates to pay for municipal services
+  - Ability to 
+  
+Then for complaining about responsibilities they have:
+  - Conduct public meetings
+  - Cover the cost of pension funds they higher officers into
+  - Not poison their constituents with lead pipes
+  - Provide body camera footage from all the cops they decided to higher
+    - Particularly galling as a clerk costs somewhere between half and a third of what an officer does and public budgeting exists, you have a Finance Department for a reason
+    
+Finally, there are things municipalities ought to advocate their authority in that they simply never will:
+  - Non-citizen voting
+  - Marginal-Progressive Income Tax
+    
+The basic idea of this series is to first establish the relationship between authority and responsibility.
+Then each piece would then provide slightly more theoretical detail, a list of examples with some detail, and one built out vignette.
+This would build off the politics piece in that if municipalities want to maintain or expand their authority, they must accept additional responsibilities both operational and information/oversight.
+
+In particular, I would want this to really take the fucking air out of IML which is constantly complaining about Chicago and Springfield while talking about how little old municipalities can't do anything because they have no money, but also you need to not give us more taxing authority but also you had better send us more state shared revenues but also you had better not expect we accomplish any social goals with said resources.
+Seriously, the degree to which IML has complained about lead service line rules would make you think Illinois municipalities were infants that had their lolly-pops taken away and then thrown into the mines and not, you know, massively numerous governments with broad taxing authority.
+
+## What's the Matter with North Carolina?
+
+Not taking any inspiration really from Frank 2004; instead, this piece would simply investigate to what degree North Carolina has figured out municipal government and why it is so far ahead of every other state.
+
+Seriously, it feels like every damn time I look up from my desk, some NC municipality or county has developed yet another incredibly pro-social, democratic, and effective solution to a public problem from housing/homelessness to education/communications to finance to the stupidly massive expense which is policing.
+
+In this way, it is less "What's the Matter with North Carolina?" and more so "What's the Matter with the Rest of Us?" to which I would respond see the above described series.
+
+## Shun the Non-Believers!
+
+Progressives, by somewhat by definition, push for policies with strong normative foundations and solid empirical support from positivist research.
+Eventually they get to implement the policy and then the backlash occurs.
+The observation which motivates this piece is that oftentimes, in the face of backlash, people purportedly on the left who tacitly supported the progressive policies immediately say something along the lines of 'we have been lying to everyone the entire time and actually policy y doesn't do x, it really does x^-1 and the lefties forced us into supporting it'. 
+
+Now this has been discussed ad nauseum, what I seek to add is a less extreme yet no less damaging version of this.
+In this version, policy makers and politicians state belief in system x for a, b, and c reasons but as soon as a, b, or c start heading in a negative direction (note, not the inverse) they freak-out and skip over policy x.
+Examples for this include public bidding for projects. I am specifically thinking of munitions manufacturing bidding due to the war in Ukraine during the Biden administration.
+It is broadly accepted that competitive bidding is an effective tool for achieving the goals downstream of incentives.
+However, many people also argue the bureaucracy is evil and slow and stupid and just doesn't work.
+So when the US needed to ramp production of artillery munitions, well the Biden administration could add incentives for quick scaling of production and early delivery; instead, it cut the process, skipped basic due diligence, and wasted hundreds of millions of dollars on a whim.
+
+A more general example of this is with democratic processes themselves.
+Anytime an emergency (or what someone can sell as an emergency) occurs, everyone insists on giving immense power to an individual to take the lead and streamline decision making.
+They instantly forget there are damn good reasons we attempt to structure decision-making the ways we do.
+
+A similar example is transparency from local governments. In the public administration space people are generally highly supportive of transparency in public, but as soon as a potentially contentious topic appears or an important decision is to be made, they will almost certainly hide away.
+We see this in home-rule referendums, budgeting in general, police policy, and many more realms.
+
+I would aim to (first anchor the audience at the top of the article) end the article with emphasizing that if we believe policy x is better than policy y on topics a, b, and c, our knee-jerk reaction to a, b, or c declining should not to immediately state we were wrong and stupid and actually corrupt this entire time and that policy y was the right answer the entire time; but instead, evaluate how to modify x to address a, b, and c in this new environment. This is not to say that decision makers and politicians should not change their policy choices or approaches, but that in the policy process when you try policy x, there are presumably many reasons you chose x over y and this continues to be true even if it is not a panacea. It is an understandable reaction since then entire time you are implementing policy x the supporters of policy y are complaining and talking about how x will end the world etc... and so when a window of opportunity is reopened, supporters for policy y have been there the entire time and are ready to push policy y. This is one of the reasons having a normative basis for policies is important, it is less likely the entire social environment and normative position change over night, there are still normative reasons to support x which are likely easier to argue than research based support for x in the face of the public issue continuing to decline (see Biden inflation).
+
+### Public Revenue "Diversification"
+
+When discussing home rule in Illinois, and I imagine many other states, by far the largest consideration is additional authority to assess fees and taxes. This additional authority effectively allows for revenue diversification with two major benefits, one governance and one political. The good governance benefit is that diversified revenues are presumably more resilient than less varied revenues. The supposed political benefit is these diversified revenues are almost targeted and designed 

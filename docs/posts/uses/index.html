@@ -73,7 +73,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootswatch/4.5.2/cyborg/bootstrap.min.cssformat">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -140,7 +140,16 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#hardware" id="toc-hardware" class="nav-link active" data-scroll-target="#hardware">Hardware</a></li>
+  <li><a href="#software" id="toc-software" class="nav-link" data-scroll-target="#software">Software</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -181,9 +190,99 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Write your content here…</p>
+<p>A relatively up-to-date listing of all the stuff I use to get things done. Inspired by <a href="https://www.cgoodman.com/blog/2026-01-01-uses/">Dr.&nbsp;Goodman</a>, <a href="https://usesthis.com/">Uses This</a> and <a href="https://defaults.rknight.me/">App Defaults</a>.</p>
+<hr>
+<section id="hardware" class="level2">
+<h2 class="anchored" data-anchor-id="hardware">Hardware</h2>
+<p>This is all the hardware that I utilize, devices, their components and accessories.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">Devices</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">Accessories</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<ul>
+<li><p>Server (HomeLab): In Southern Illinois at my parents’ house (yay, I don’t pay the electrical). This is the primary workhorse of all my compute. Any selfhosted services such as websites, RStudio Server etc… run off this. I have two regrets with the HomeLab, I didn’t start earlier and I didn’t move faster (I would like to go full selfhosted XaaS but I am storage constrained).</p>
+<ul>
+<li>Ryzen 5600X</li>
+<li>RTX 2000 ADA 16GB</li>
+<li>64GB ECC RAM</li>
+</ul></li>
+<li><p>Desktop: In the living room, used for watching media and playing video games.</p>
+<ul>
+<li>Threadripper 1920x</li>
+<li>RTX 2060 SUPER</li>
+<li>16GB RAM</li>
+</ul></li>
+<li><p>Samsung S20 Ultra: It is a phone that works</p></li>
+<li><p>Microsoft Surface Laptop 7th Edition: I was curious about Arm on Windows and needed a new laptop. It serves as my primary workhorse with my using it to remote in or use self-hosted web services for compute tasks on the homelab or into the living room desktop for gaming.</p></li>
+</ul>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<ul>
+<li><p>Keychron M5 (<strong>mouse</strong>): My first vertical mouse, it is amazing.</p></li>
+<li><p>NIZ Plum Atom 68 Electro-Capacitive (<strong>keyboard</strong>): Topre inspired switches I love it, most would probably dislike it.</p></li>
+<li><p>WB7022 (<strong>webcam</strong>): It is a great camera… if it detected full USB bandwidth. It required USB 3.0+ for HDR, 4k etc… and it simply doesn’t detect that so I am framerate, resolution and feature locked. Yes I have tried that fix.</p></li>
+<li><p><strong>Audio Equipment</strong>: I purchased all of this six years ago and have scarcely looked back</p>
+<ul>
+<li>Drop + HiFiMan HE-X4 (<strong>headphone</strong>): Great, cheap, open-ear planar magnetics with a neutral (tunable) signature.</li>
+<li>Schitt Stack (<strong>amp &amp; dac</strong>): Great, relatively cheap.</li>
+<li>Scarlett Solo Gen 2 (<strong>XLR Interface</strong>): Good enough and cheap</li>
+<li>Shure SM57-LC (<strong>microphone</strong>): I did low brass for drum corps, marching band, concert band… I needed something that could record my practice and not sound awful for voice (it is fine, as always, positioning is key).</li>
+<li>Sennheiser HD 4.50 BTNC (<strong>wireless headphones</strong>): Cheap and good enough.</li>
+</ul></li>
+<li><p>Cable Matters 107054 (<strong>laptop doc</strong>): One of the only docs with a sensible number of USB A ports (so many have a weird number of USB C and media ports) though I think one of the USB chipsets is dead because the top two USB 3.2 ports no longer function… I’ve had it just over a year.</p></li>
+<li><p>JetKVM (<strong>KVM</strong>): Sometimes SSH just isn’t good enough/I want to test services locally. HDMI is very finicky and oftentimes simply doesn’t work… defeating my entire purpose of having it.</p></li>
+<li><p><strong>Monitor</strong>: Some hand-me-down LG OLED, it works!</p></li>
+<li><p>GL-BE9300 (<strong>router</strong>): It is an amazing router with plugin support</p></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="software" class="level2">
+<h2 class="anchored" data-anchor-id="software">Software</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true">Server (HomeLab)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false">Laptop</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-3" role="tab" aria-controls="tabset-2-3" aria-selected="false">Desktop</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<ul>
+<li><p>Ubuntu (<strong>OS</strong>): It works and is reasonably lightweight.</p></li>
+<li><p>Cloudflare (<strong>DNS</strong>): After two years I have finally surrendered to the long death that all system administrators eventually submit to: Cloudflare. I have decided it was simply unnecessary/irresponsible to maintain open ports to the WAN and while solutions such as tailscale could work for certain services, it would not for all. This paired with recent updates to SSL certification and encryption needs has led me to shift to Cloudflared Tunnels for simplified DNS management, access management, and encryption.</p></li>
+<li><p>Docker Compose (<strong>containerization</strong>): Brilliant, love it, no notes.</p>
+<ul>
+<li>Professional Website (<strong>web server</strong>): GRAV CMS docker image, mostly defaul</li>
+<li>This Website (<strong>web server</strong>): NGinx serving static HTML made using…</li>
+<li>RStudio Server (<strong>IDE</strong>): Brilliant, amazing, wish I didn’t need a rather silly kludge to add 2FA to the Community Edition though. It does seem all the cool social scientists are actually moving to Positron, I guess it is python native so works better for a lot of emerging data analysis methods than RStudio so I am going to check it out. I just find something off putting about it using SSH for remote compute.</li>
+<li>Shiny Server (<strong>interactive services</strong>): My maps, my beautiful, beautiful interactive map! I should probably just us obsJS or whatever to wrap my R code.</li>
+<li>Mastodon (<strong>social media</strong>): Just for fun.</li>
+<li><strong>Minecraft</strong>: Of course.</li>
+<li><strong>Traefik</strong>: Brilliant, love it, no notes.</li>
+</ul></li>
+<li><p><strong>Bare Metal</strong>: I avoid it but sometimes I don’t want to bother with a container and just run code on the server host directly</p></li>
+<li><p>BlueHost (<strong>DNS</strong>): I would be remiss not to mention my preferred DNS provider, it works and mostly gets out of the way.</p></li>
+</ul>
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<ul>
+<li><p>Windows 11 (<strong>OS</strong>): Dear god, someone save me… This is my biggest regret regarding getting a laptop with Snapdragon X Elite.</p></li>
+<li><p>Firefox (<strong>browser</strong>): It isn’t pure spyware and is what I use to do most of my coding via RStudio Server running on the HomeLab</p></li>
+<li><p>Zotero 10 (<strong>notes</strong>): Brilliant, love it, I just installed it 9/24/2026 and have no clue how I made it this far without it. I added the amazing Zotero OCR plugin which utilizes Tesseract and Better Notes for reading summary templates, absolutely stunning how well it works.</p></li>
+<li><p>1Password (<strong>password management</strong>): Amazing, it just works which is all I could possibly ask for a password manager.</p></li>
+<li><p>PIA (<strong>VPN</strong>): It just works and has proper flow control.</p></li>
+<li><p>Office Suite (<strong>productivity</strong>): It is what NIU uses and I have forever, I am looking at NextCloud but only if I can fully and truly selfhost it.</p></li>
+<li><p>Outlook (<strong>email</strong>): Actually quite a good email client, minimal AI bs, good workflow configuration and decent multi-account support.</p></li>
+<li><p>RStudio (<strong>IDE &amp; writing</strong>): For those times when I am too lazy to login to RStudio Server or am troubleshooting.</p></li>
+<li><p>OBS (<strong>AV management</strong>): Virtual displays and audio sourcing works quite well, I also use it occasionally for super low FPS recordings of my D&amp;D sessions for future reference.</p></li>
+<li><p>Stremio (<strong>media</strong>): I absolutely only use it as a media management and do not make use of any additional plugins or other utilities to source media.</p></li>
+</ul>
+</div>
+<div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
+
+</div>
+</div>
+</div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

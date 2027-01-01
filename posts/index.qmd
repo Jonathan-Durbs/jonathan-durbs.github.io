@@ -11,5 +11,6 @@ draft: false
 This page will be where my general blog will live.
 This is meant to serve as a repository of my workflow, general thoughts and approach to my work.
 
-The first post and one I will generally prioritize for maintenance is my [Uses](./uses/index.qmd) page.
+The first post and one I will generally prioritize for maintenance is my [Uses](./uses/index.qmd) page. This page outlines the software and hardware (as well as anything I was to talk about) I am utilizing to (not) complete my work.
 
+The second post which I will also prioritize for maintenance is my [Ideas](./ideas/index.qmd) page. This page will host a list of ideas for blog posts, opinion pieces, or even academic projects that I simply do not have the time or immediate inclination/ability to pursue but think people should be thinking about and would be happy for someone to take and run with... Do it, please for all of our sakes!
